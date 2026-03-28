@@ -1,0 +1,7 @@
+# Movie Critics - one Twitter/X username per line
+# Lines starting with # are comments
+# Add or remove critics as needed
+#
+# Example:
+# @taborben
+# @FilmReviewMary
